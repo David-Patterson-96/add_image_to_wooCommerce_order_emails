@@ -1,2 +1,2 @@
-# add_image_to_wooCommerce_order_emails
-WordPress snippet to add main product images to a WooCommerce order emails.  
+# add_product_images_to_wooCommerce_order_emails
+This WordPress snippet adds the product images to WooCommerce notifications. 
